@@ -22,6 +22,7 @@ Unofficial, original study materials for Microsoft Certified Trainer (MCT) renew
 ## Study material
 
 - [Renewal procedure and decisions](docs/renewal-process.md)
+- [Assessment pattern, practical scenarios and preparation guide](docs/assessment-pattern-scenarios.md)
 - [Official reference links](docs/official-resources.md)
 - [20 original practice questions](practice/program-agreement-quiz.md) and [answers](practice/answer-key.md)
 - [Teach-back practice and checklist](teachback/teachback-guide.md)
