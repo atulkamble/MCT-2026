@@ -4,6 +4,19 @@ Unofficial, original study materials for Microsoft Certified Trainer (MCT) renew
 
 > **Not affiliated with or endorsed by Microsoft or Pearson.** Practice questions below are **not official assessment questions**. Always use the official current Program Agreement, teach-back slides and rubric.
 
+
+## MCT Portal announcements — December 2026
+
+Source: MCT Portal announcements supplied by a member on December 14, 2026 (IST).
+
+- **Renewal window:** Up to 90 days before membership expiration.
+- **Eligible cohort:** October 1, 2026 through May 31, 2027 (inclusive).
+- **Renewal requirements:** Log six training deliveries against your MCT email address in MTM **or** pass the MCT Renewal Assessment, available upon completion of the renewal application.
+- **Renewals are live.** Last announced MTM-to-portal sync: **December 7, 2026**. Classes ending after that date will not appear until the next sync. Only classes logged against your MCT email count toward renewal eligibility.
+- **Exam discount:** Retrieve the current MCT promo code from the authenticated [MCT Portal](https://aka.ms/mctportal) and enter it at checkout when scheduling your exam. The member-only code is not reproduced in this public repository; eligibility and validity should be checked in the portal.
+
+> The sync date is a historical snapshot, not a live status indicator. Check the portal for the latest announcement.
+
 ## Quick facts
 
 | Assessment | Requirement |
