@@ -26,3 +26,15 @@ Microsoft's renewal policy describes **six training deliveries within the renewa
 If you pass, allow **up to 72 business hours** for the result to appear in the portal, then pay the annual MCT Program fee. If the Yoodli email doesn't arrive or the MCT-linked mailbox is inaccessible, contact **mctprog@microsoft.com**. Portal problems: **mctpvsupport@pearson.com**.
 
 Source: user-provided *MCT Renewal Assessment Information Guide*, pages 1–5, and portal announcement, November 2026. Check [official assessment guide](https://aka.ms/MCT_Renewal_Assessment) before committing.
+
+## MCT Portal announcements — December 2026
+
+Source: MCT Portal announcements supplied by a member on December 14, 2026 (IST).
+
+- **Renewal window:** Up to 90 days before membership expiration.
+- **Eligible cohort:** October 1, 2026 through May 31, 2027 (inclusive).
+- **Renewal requirements:** Log six training deliveries against your MCT email address in MTM **or** pass the MCT Renewal Assessment, available upon completion of the renewal application.
+- **Renewals are live.** Last announced MTM-to-portal sync: **December 7, 2026**. Classes ending after that date will not appear until the next sync. Only classes logged against your MCT email count toward renewal eligibility.
+- **Exam discount:** Retrieve the current MCT promo code from the authenticated [MCT Portal](https://aka.ms/mctportal) and enter it at checkout when scheduling your exam. The member-only code is not reproduced in this public repository; eligibility and validity should be checked in the portal.
+
+> The sync date is a historical snapshot, not a live status indicator. Check the portal for the latest announcement.
